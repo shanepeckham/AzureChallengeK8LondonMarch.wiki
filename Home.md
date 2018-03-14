@@ -9,3 +9,5 @@ FluentD with ES and Kibana [https://www.fluentd.org/](https://www.fluentd.org/)
 [Prometheus](https://prometheus.io/docs/introduction/overview/),
  [Azure Graffana](https://azure.microsoft.com/en-gb/blog/monitor-azure-services-and-applications-using-grafana/), [grafana kubernetes dashboard](https://grafana.com/dashboards?dataSource=prometheus&search=kubernetes),
 [Kubernetes Grafana](https://github.com/giantswarm/kubernetes-prometheus)
+
+[PowerApps](https://powerapps.microsoft.com/en-us/) using a 'custom connector' with an imported swagger definition for the API
